@@ -12,7 +12,7 @@
 
 set -euo pipefail
 
-readonly VERSION="6.2.2"
+readonly VERSION="6.3.0"
 
 # ------------------------------------------------------------------------------
 # Helpers

@@ -11,7 +11,7 @@
 # -E propagates ERR trap into functions/subshells
 set -Eeuo pipefail
 
-readonly VERSION="6.2.2"
+readonly VERSION="6.3.0"
 readonly LOG_FILE="/var/log/expand-lxc.log"
 
 # ==============================================================================
