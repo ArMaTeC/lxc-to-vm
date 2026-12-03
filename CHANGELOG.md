@@ -16,6 +16,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **`lxc-to-vm.sh`**: preserve setuid/setgid bits and file capabilities
+  when normalizing unprivileged container ownership, remap namespaced
+  capability root IDs, and process hardlinked files only once. Normalization
+  errors now fail conversion, and failed batch/range items release their
+  resources before optional snapshot rollback and the next conversion
 - **`shrink-lxc.sh`**: a container whose filesystem minimum (`resize2fs -P`)
   was at or above the current disk size failed with "lvresize failed" in
   batch runs — the adjusted target is now re-checked and the run exits
